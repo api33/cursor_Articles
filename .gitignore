@@ -1,0 +1,8 @@
+AITrack/
+memory/
+Templates/
+*扫描.pdf
+tools/bin/
+tools/out/
+.DS_Store
+__pycache__/
